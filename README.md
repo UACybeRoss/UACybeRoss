@@ -33,7 +33,7 @@
 ---
 
 ### 📊 Academic Verification
-- 📄 **Research Paper:** *Pending DOI via Zenodo*.
+- 📄 **Research Paper:** *https://doi.org/10.5281/zenodo.19064659*.
 - 🏛️ **Affiliation:** University of Tasmania, Australia.
 
 <p align="center">
